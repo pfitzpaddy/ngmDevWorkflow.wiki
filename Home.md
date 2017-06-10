@@ -1,16 +1,28 @@
 # ngmDevWorkflow
-Development workflow and pilot for djagno-angular xlsforms web application framework
+Development workflow & pilot for djagno-angular xlsforms web application framework
 
 ## Business Requirement
 A web application framework is required that enables a system administrator to deploy an online reporting system for a real-time reporting workflow.
 
+The user access will be based on the following types;
+* Group Coordinator
+* User
+
+
 ### User
 The user requires the following functionality;
-* Register to the system with the ability to select from a list of any available and existing groups as defined by the system admin
-* View and update user profile
-* View user activity history feed
-* Post messages to a group board
-* Complete survey forms as as defined by the system admin
+* To register to the system with the ability to select from a list of any available & existing groups as defined by the system admin
+* View & update user profile settings, including notifications
+* View user activity feed
+* Post messages to associated user groups
+* View user associated projects as defined by the system admin
+* Select a project to view a list of submitted forms
+* View, edit & submit survey forms of selected projects
+* View aggregated survey data in graphic format to display indicators and trends that will summarise submissions.
+
+### Group Coordinator
+The group coordinator will act as system administrator and be responsible for group settings, managing the users, user groups and projects. The group coordinator requires the following functionality;
+
 
 ### System Administrator
 For a system administrator the following functionality is required;

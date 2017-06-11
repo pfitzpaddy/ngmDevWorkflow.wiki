@@ -26,7 +26,7 @@ The User requires the following functionality;
 * Post messages to associated groups
 * View associated projects as defined by the system admin
 * Select a project to view a list of submitted forms
-* View, edit & submit survey forms of selected projects
+* View, edit & submit survey forms of selected project
 * View aggregated survey data in graphic format to display indicators and trends that will summarise personal submissions.
 
 ### Group Coordinator
@@ -42,7 +42,7 @@ The group coordinator will act as system administrator and be responsible for gr
 * Delete messages from associated group
 * Deploy a survey as a project to associated group that alerts each User and requires submission.
 * Select a project to view a list of submitted forms
-* View, edit & submit survey forms of selected projects
+* View, edit & submit survey forms of selected project
 * View aggregated survey data in graphic format to display indicators and trends that will summarise group submissions.
 
 ## Approach
